@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
+
+input {
+    padding: 5px;
+    width: 150px;
+}
+
+button {
+    padding: 15px;               /* Makes the button larger */
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 50%;          /* Makes it circular */
+    border: none;                /* Removes default border */
+    background-color: #4CAF50;   /* Green color */
+    color: white;                /* White text */
+    font-size: 18px;              /* Bigger text */
+}
+
+button:hover {
+    background-color: #45a049;   /* Slightly darker on hover */
+}
+
+#result {
+    font-weight: bold;
+    color: darkblue;
+}
